@@ -8,6 +8,12 @@ Quick-access dashboard for staff of the Government Services Centre – Gaafu Dha
 
 To change the links or the PIN, regenerate `index.html` with the build script (kept outside this repo).
 
+## Staff Directory (`/staff/`)
+- Linked from the dashboard under **Office Tools**. Same 4-digit PIN; opening it from the dashboard carries the PIN over.
+- Lists staff by group (Management, Officers, Associate Officers, Support Staff) with designation, email, office and mobile numbers. Search covers names, designations, emails and numbers.
+- The staff list is encrypted with the dashboard PIN the same way as the dashboard links. ID card numbers are not included.
+- To update the list or after changing the PIN, rebuild `staff/index.html` with `build_staff.py` (kept outside this repo with the staff data file).
+
 ## Annual Leave Planner (`/annual-leave/`)
 - Linked from the dashboard under **Office Tools**. Uses the same 4-digit PIN (opening it from the dashboard carries the PIN over).
 - Staff leave calendar recovered from the old annualleave.gaafudhaalu.gov.mv site. Anyone with the PIN can view, add, move and delete leave and edit the staff list.
