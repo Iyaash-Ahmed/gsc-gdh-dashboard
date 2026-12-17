@@ -105,7 +105,7 @@
         const q = state.search.trim().toLowerCase();
         const referenced = new Set(state.events.map((e) => e.personId));
         return state.persons.filter((p) => {
-            if (!p.active && !state.showInactive && !referenced.has(p.id)) return false;
+            if (!p.active && !state.showInactive) return false;   // staff who have left: hidden unless "Show inactive" is ticked
             if (state.onlyWithLeave && !referenced.has(p.id)) return false;
             if (q && !(p.name.toLowerCase().includes(q) || p.id.toLowerCase().includes(q))) return false;
             return true;
